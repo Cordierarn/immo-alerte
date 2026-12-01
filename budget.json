@@ -1,37 +1,10 @@
 {
-  "appels": 882,
-  "credits": 12245,
+  "appels": 1,
+  "credits": 0,
   "dernier_appel": {
-    "agence:foncia": 1795904753.7245736,
-    "agence:laforet": 1795879019.192459,
-    "coloc:figaro": 1795879110.3068476,
-    "coloc:lacartedescolocs": 1795879119.0312488,
-    "coloc:leboncoin": 1795879110.088656,
-    "coloc:seloger": 1795879110.10521,
-    "coloc:superimmo": 1795879110.3163145,
-    "entreparticuliers": 1795879083.25558,
-    "figaro": 1795879086.445302,
-    "leboncoin": 1795879044.5319448,
-    "pap": 1795879048.7548862,
-    "parking:leboncoin": 1795879126.6503894,
-    "seloger": 1795879081.262822,
-    "superimmo": 1795879089.0234215
+    "agence:foncia": 1796115194.042254
   },
-  "mois": "2026-11",
-  "par_provider": {
-    "agence:foncia": 2250,
-    "agence:laforet": 90,
-    "coloc:lacartedescolocs": 294,
-    "coloc:leboncoin": 1345,
-    "coloc:seloger": 40,
-    "coloc:superimmo": 14,
-    "entreparticuliers": 49,
-    "figaro": 49,
-    "leboncoin": 1465,
-    "pap": 3455,
-    "parking:leboncoin": 1230,
-    "seloger": 1915,
-    "superimmo": 49
-  },
+  "mois": "2026-12",
+  "par_provider": {},
   "restant_compte": 0
 }
