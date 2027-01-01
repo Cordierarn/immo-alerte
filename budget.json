@@ -1,10 +1,12 @@
 {
   "appels": 1,
-  "credits": 0,
+  "credits": 25,
   "dernier_appel": {
-    "agence:foncia": 1796115194.042254
+    "agence:foncia": 1798814663.1073418
   },
-  "mois": "2026-12",
-  "par_provider": {},
-  "restant_compte": 0
+  "mois": "2027-01",
+  "par_provider": {
+    "agence:foncia": 25
+  },
+  "restant_compte": 975
 }
